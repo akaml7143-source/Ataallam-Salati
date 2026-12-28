@@ -59,6 +59,9 @@ jobs:
       - name: Add Capacitor Android platform
         run: npx cap add android
 
+      - name: Install user-provided Android launcher icon
+        run: node scripts/install-android-icon.mjs
+
       - name: Sync web app
         run: npx cap sync android
 
