@@ -1,3 +1,4 @@
+/* Source references checked against the official Sistani site on 2026-12-28. */
 const OFFICIAL = "https://www.sistani.org/arabic/book/23720/";
 const lessons = [
 {id:"prayer-count",group:"prayer",title:"الصلوات اليومية وعدد الركعات",desc:"عدد ركعات الصبح والظهر والعصر والمغرب والعشاء.",tag:"معلومة أساسية",source:"https://www.sistani.org/arabic/book/23720/4789/",sourceTitle:"منهاج الصالحين: أعداد الفرائض والنوافل",sections:[{title:"الصلوات اليومية",steps:[["صلاة الصبح","ركعتان."],["صلاة الظهر","أربع ركعات."],["صلاة العصر","أربع ركعات."],["صلاة المغرب","ثلاث ركعات."],["صلاة العشاء","أربع ركعات."]],note:"تقصر الصلاة الرباعية في السفر بشروطها الشرعية فتكون ركعتين. لا تطبّق حكم القصر من دون مراجعة شروطه."}]},
