@@ -39,7 +39,7 @@ jobs:
       - name: Install Android SDK packages
         shell: bash
         run: |
-          SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          SDK_ROOT="\${ANDROID_HOME:-\${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
           echo "ANDROID_HOME=$SDK_ROOT" >> "$GITHUB_ENV"
           echo "ANDROID_SDK_ROOT=$SDK_ROOT" >> "$GITHUB_ENV"
           SDKMANAGER="$(find "$SDK_ROOT/cmdline-tools" -type f -name sdkmanager | sort -V | tail -n 1)"
@@ -66,7 +66,6 @@ jobs:
         working-directory: android
         shell: bash
         run: |
-          cd android
           for attempt in 1 2 3 4; do
             echo "Gradle build attempt $attempt/4"
             if ./gradlew --no-daemon --max-workers=2 assembleDebug --stacktrace; then
@@ -74,7 +73,7 @@ jobs:
             fi
             if [ "$attempt" -lt 4 ]; then
               delay=$((attempt * 20))
-              echo "Gradle dependency download/build failed; retrying in ${delay}s."
+              echo "Gradle dependency download/build failed; retrying in \${delay}s."
               sleep "$delay"
             fi
           done
