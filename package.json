@@ -1,0 +1,17 @@
+{
+  "name": "ataallam-salati",
+  "version": "0.1.0",
+  "private": true,
+  "description": "أتعلّم صلاتي - دليل تعليمي للطهارة والصلاة",
+  "scripts": {
+    "build": "node scripts/check-content.mjs",
+    "android:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "9.2.1",
+    "@capacitor/core": "9.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.1"
+  }
+}
