@@ -1,0 +1,9 @@
+{
+  "appId": "com.akaml7143.ataallamsalati",
+  "appName": "أتعلّم صلاتي",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
