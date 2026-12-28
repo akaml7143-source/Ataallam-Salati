@@ -12,4 +12,4 @@ mkdirSync("www", { recursive: true });
 for (const file of ["index.html", "styles.css", "app.js"]) {
   copyFileSync(file, "www/" + file);
 }
-console.log("Content checks passed and offline web bundle prepared in www/.");
+if (process.execPath) {\n  const { spawnSync } = await import("node:child_process");\n  const syntax = spawnSync(process.execPath, ["--check", "app.js"], { stdio: "inherit" });\n  if (syntax.status !== 0) process.exit(syntax.status ?? 1);\n}\nconsole.log("Content checks passed and offline web bundle prepared in www/.");
